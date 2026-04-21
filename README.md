@@ -9,6 +9,10 @@ This workspace contains the laboratory assignments for the Machine Learning subj
 
 The assignments show a complete workflow from basic dataframe operations to supervised and unsupervised learning. Several notebooks use small custom datasets, while others work with CSV files such as Uber fares, diabetes records, temperature data, Iris measurements, admissions data, and mall customer data.
 
+## Course Project
+
+Course Project Repository: [Pre-Delinquency-Intervention-System](https://github.com/apurvv28/Pre-Delinquency-Intervention-System.git)
+
 ## Author
 
 Apurv Saktepar  
